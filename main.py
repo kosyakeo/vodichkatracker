@@ -1,5 +1,9 @@
 def add_expense():
+<<<<<<< HEAD
     print("ADD")
+=======
+    print("SHOW")
+>>>>>>> feature-show
 
 def show_expenses():
     pass
