@@ -12,7 +12,7 @@ def total_expenses():
     pass
 
 def delete_expense():
-    pass
+    print("DELETE")
 
 
 def menu():
