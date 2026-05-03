@@ -1,5 +1,5 @@
 def add_expense():
-    pass
+    print("SHOW")
 
 def show_expenses():
     pass
