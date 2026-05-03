@@ -1,15 +1,11 @@
 def add_expense():
-<<<<<<< HEAD
-    print("ADD")
-=======
-    print("SHOW")
->>>>>>> feature-show
+    print("EXPENSE MODULE")
 
 def show_expenses():
     pass
 
 def total_expenses():
-    pass
+    print("TOTAL")
 
 def delete_expense():
     pass
